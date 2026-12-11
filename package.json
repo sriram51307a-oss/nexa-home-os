@@ -1,0 +1,13 @@
+{
+  "name": "nexa-homeos",
+  "version": "1.0.0",
+  "description": "Nexa HomeOS - AI-powered Smart Home Dashboard",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}

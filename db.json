@@ -1,0 +1,234 @@
+{
+  "theme": "dark",
+  "activeScene": "none",
+  "waterTankLevel": 10,
+  "waterPumpRunning": false,
+  "indoorTemp": 20,
+  "securityArmed": true,
+  "co2Level": 350,
+  "devices": [
+    {
+      "id": "lr-light",
+      "name": "Living Room Light",
+      "category": "light",
+      "room": "livingroom",
+      "status": true,
+      "value": 75,
+      "power": 12,
+      "lastActive": "2 mins ago"
+    },
+    {
+      "id": "lr-fan",
+      "name": "Living Room Fan",
+      "category": "fan",
+      "room": "livingroom",
+      "status": true,
+      "value": 3,
+      "power": 45,
+      "lastActive": "Active now"
+    },
+    {
+      "id": "lr-ac",
+      "name": "Living Room AC",
+      "category": "ac",
+      "room": "livingroom",
+      "status": false,
+      "value": 22,
+      "power": 1200,
+      "lastActive": "1 hr ago"
+    },
+    {
+      "id": "lr-tv",
+      "name": "Smart TV",
+      "category": "tv",
+      "room": "livingroom",
+      "status": false,
+      "value": 15,
+      "power": 120,
+      "lastActive": "3 hrs ago"
+    },
+    {
+      "id": "br-light",
+      "name": "Bedroom Lights",
+      "category": "light",
+      "room": "bedroom",
+      "status": false,
+      "value": 50,
+      "power": 18,
+      "lastActive": "5 hrs ago"
+    },
+    {
+      "id": "br-fan",
+      "name": "Bedroom Fan",
+      "category": "fan",
+      "room": "bedroom",
+      "status": false,
+      "value": 2,
+      "power": 40,
+      "lastActive": "5 hrs ago"
+    },
+    {
+      "id": "br-ac",
+      "name": "Bedroom AC",
+      "category": "ac",
+      "room": "bedroom",
+      "status": true,
+      "value": 24,
+      "power": 950,
+      "lastActive": "Active now"
+    },
+    {
+      "id": "k-fridge",
+      "name": "Smart Refrigerator",
+      "category": "refrigerator",
+      "room": "kitchen",
+      "status": true,
+      "value": 4,
+      "power": 180,
+      "lastActive": "Constant"
+    },
+    {
+      "id": "k-oven",
+      "name": "Smart Oven",
+      "category": "oven",
+      "room": "kitchen",
+      "status": false,
+      "value": 180,
+      "power": 1500,
+      "lastActive": "Yesterday"
+    },
+    {
+      "id": "k-gas",
+      "name": "Gas & Smoke Detector",
+      "category": "security",
+      "room": "kitchen",
+      "status": true,
+      "value": 0,
+      "power": 2,
+      "lastActive": "Constant"
+    },
+    {
+      "id": "bh-heater",
+      "name": "Water Heater",
+      "category": "water",
+      "room": "bathroom",
+      "status": false,
+      "value": 60,
+      "power": 2000,
+      "lastActive": "3 hrs ago"
+    },
+    {
+      "id": "bh-leak",
+      "name": "Flood Sensor",
+      "category": "security",
+      "room": "bathroom",
+      "status": true,
+      "value": 0,
+      "power": 1,
+      "lastActive": "Constant"
+    },
+    {
+      "id": "g-pump",
+      "name": "Irrigation Pump",
+      "category": "water",
+      "room": "garden",
+      "status": false,
+      "value": 0,
+      "power": 750,
+      "lastActive": "6 hrs ago"
+    },
+    {
+      "id": "g-light",
+      "name": "Outdoor Floodlights",
+      "category": "light",
+      "room": "garden",
+      "status": true,
+      "value": 80,
+      "power": 80,
+      "lastActive": "12 hrs ago"
+    },
+    {
+      "id": "f-lock",
+      "name": "Main Smart Lock",
+      "category": "security",
+      "room": "livingroom",
+      "status": true,
+      "value": 0,
+      "power": 3,
+      "lastActive": "Constant"
+    },
+    {
+      "id": "s-cctv",
+      "name": "Main CCTV Camera",
+      "category": "security",
+      "room": "garden",
+      "status": true,
+      "value": 0,
+      "power": 15,
+      "lastActive": "Constant"
+    }
+  ],
+  "rules": [
+    {
+      "id": 1,
+      "trigger": "Time is 10:00 PM",
+      "action": "Turn ON Outdoor Floodlights",
+      "active": true
+    },
+    {
+      "id": 2,
+      "trigger": "Gas Leakage Detected",
+      "action": "Sound Emergency Alarm",
+      "active": true
+    },
+    {
+      "id": 3,
+      "trigger": "Water Level < 30%",
+      "action": "Start Irrigation Pump",
+      "active": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": 4,
+      "type": "security",
+      "title": "Rule Fired",
+      "desc": "Timer Rule: Outdoor Floodlights switched ON.",
+      "time": "Just now",
+      "unread": true
+    },
+    {
+      "id": 1,
+      "type": "security",
+      "title": "System Armed",
+      "desc": "Nexa HomeOS security system armed and sync active.",
+      "time": "10 mins ago",
+      "unread": true
+    },
+    {
+      "id": 2,
+      "type": "energy",
+      "title": "High Power Alert",
+      "desc": "Bedroom AC has been active for 6 hours continuously.",
+      "time": "1 hr ago",
+      "unread": true
+    },
+    {
+      "id": 3,
+      "type": "system",
+      "title": "Predictive Service Check",
+      "desc": "Refrigerator compressor health index drops below 80%. Maintenance scheduled.",
+      "time": "2 hrs ago",
+      "unread": false
+    }
+  ],
+  "geofencingDistance": 2.5,
+  "voiceLogs": [
+    {
+      "id": 1,
+      "sender": "bot",
+      "text": "Hello Sarah, Nexa AI active. You can type commands here, e.g. \"turn on Living Room AC\".",
+      "time": "12:00 PM"
+    }
+  ]
+}
